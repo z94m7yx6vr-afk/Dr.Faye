@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PharmaMaster S8 PRO</title>
+
+<style>
+body{
+font-family:-apple-system,BlinkMacSystemFont;
+margin:0;
+background:#f2f4f8;
+}
+
+header{
+background:#0b3d91;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+background:white;
+padding:10px;
+position:sticky;
+top:0;
+}
+
+nav button{
+margin:5px;
+padding:8px 12px;
+border:none;
+border-radius:8px;
+background:#0b3d91;
+color:white;
+cursor:pointer;
+}
+
+nav button:hover{
+background:#062d6b;
+}
+
+.section{
+display:none;
+padding:20px;
+}
+
+.active{
+display:block;
+}
+
+.card{
+background:white;
+padding:15px;
+margin-bottom:15px;
+border-radius:10px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+h2{color:#0b3d91;}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>📚 PharmaMaster S8 PRO</h1>
+<p>Master 1 Pharmacie – Semestre 8</p>
+</header>
+
+<nav>
+<button onclick="show('galenique')">Galénique</button>
+<button onclick="show('hema')">Hématologie</button>
+<button onclick="show('vaccin')">Vaccinologie</button>
+<button onclick="show('legislation')">Législation</button>
+<button onclick="show('phyto')">Phytothérapie</button>
+<button onclick="show('hydro')">Hydrologie</button>
+<button onclick="show('officine')">Conseil</button>
+<button onclick="show('sante')">Santé Publique</button>
+<button onclick="show('dev')">Développement</button>
+</nav>
+
+<!-- GALÉNIQUE -->
+<div id="galenique" class="section active">
+<div class="card">
+<h2>📖 Galénique – Cours</h2>
+- Biodisponibilité (F = AUC orale/AUC IV)<br>
+- Effet de premier passage hépatique<br>
+- Excipients : diluants, liants, désintégrants, lubrifiants<br>
+- Stabilité : hydrolyse, oxydation, photolyse<br>
+- Formes : comprimés, gélules, injectables
+</div>
+
+<div class="card">
+<h3>📝 Examen Type</h3>
+1) Définir biodisponibilité.<br>
+2) Citer 4 excipients et leurs rôles.<br>
+3) Calcul dose mg/kg pour 70 kg si 10 mg/kg.
+</div>
+
+<div class="card">
+<h3>📊 Devoir</h3>
+Formuler une crème dermatologique : excipients + justification.
+</div>
+</div>
+
+<!-- HÉMATOLOGIE -->
+<div id="hema" class="section">
+<div class="card">
+<h2>🩸 Hématologie – Cours</h2>
+- Hématopoïèse médullaire<br>
+- Anémies : microcytaire (fer), macrocytaire (B12), normocytaire<br>
+- Interprétation : Hb ↓ + VGM ↓ = carence martiale probable
+</div>
+
+<div class="card">
+<h3>📝 Examen</h3>
+Interpréter un hémogramme avec Hb 8 g/dL, VGM 70 fL.
+</div>
+</div>
+
+<!-- VACCINOLOGIE -->
+<div id="vaccin" class="section">
+<div class="card">
+<h2>💉 Vaccinologie – Cours</h2>
+- Vaccins vivants atténués<br>
+- Inactivés<br>
+- Sous-unitaires<br>
+- ARN messager<br>
+- Mémoire immunitaire IgM → IgG
+</div>
+
+<div class="card">
+<h3>📝 Examen</h3>
+Comparer vaccin vivant vs inactivé (avantages / risques).
+</div>
+</div>
+
+<!-- LÉGISLATION -->
+<div id="legislation" class="section">
+<div class="card">
+<h2>⚖️ Législation</h2>
+- Responsabilité civile et pénale<br>
+- Pharmacovigilance<br>
+- Bonnes pratiques de dispensation
+</div>
+</div>
+
+<!-- PHYTOTHÉRAPIE -->
+<div id="phyto" class="section">
+<div class="card">
+<h2>🌿 Phytothérapie</h2>
+- Principes actifs végétaux<br>
+- Toxicité hépatique possible<br>
+- Interactions millepertuis + contraceptifs
+</div>
+</div>
+
+<!-- HYDROLOGIE -->
+<div id="hydro" class="section">
+<div class="card">
+<h2>💧 Hydrologie & Thermalisme</h2>
+- Classification des eaux minérales<br>
+- Indications dermatologiques<br>
+- Propriétés physico-chimiques
+</div>
+</div>
+
+<!-- CONSEIL -->
+<div id="officine" class="section">
+<div class="card">
+<h2>🏥 Conseil en Officine</h2>
+- Technique de questionnement<br>
+- Conseil douleur / fièvre<br>
+- Interaction AVK + AINS
+</div>
+</div>
+
+<!-- SANTÉ PUBLIQUE -->
+<div id="sante" class="section">
+<div class="card">
+<h2>🌍 Santé Publique</h2>
+- Morbidité / mortalité<br>
+- Transition épidémiologique<br>
+- Programmes nationaux de vaccination
+</div>
+</div>
+
+<!-- DÉVELOPPEMENT -->
+<div id="dev" class="section">
+<div class="card">
+<h2>🏭 Développement & Production</h2>
+- Phases I-IV essais cliniques<br>
+- GMP<br>
+- Contrôle qualité
+</div>
+</div>
+
+<script>
+function show(id){
+document.querySelectorAll('.section').forEach(sec=>sec.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+}
+</script>
+
+</body>
+</html>
